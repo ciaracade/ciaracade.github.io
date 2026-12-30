@@ -53,17 +53,18 @@ export default function Home() {
             </a>
           </div>
           <div className="text-sm mb-4">
-            Hello, my name is Ciara. I'm a Software Engineer at Bloomberg and incoming
-            Computer Science Graduate Student at @ Georgia Institute of Technology.
+            Hello, my name is Ciara. I&apos;m a software engineer at Bloomberg. I recently graduated from CS @ UMich and
+            currently attend Georgia Institute of Technology for my Masters in Computer Science specializing in Machine Learning.
           </div>
           <p className="text-sm mb-4">
-            
-            I'm currently rebuilding my mathematical foundation starting from Algebra and Pre-Calulus.
-            I'm also a Content Creator with 34k+ total following across LinkedIn, Instagram, Tiktok, and X.
-            In my free time, I like to read books about interesting people and learn chess and poker. 
+            I like building things with AI and learning about ML. I&apos;m also Content Creator in tech with 34k+ total following across LinkedIn,
+            Instagram, Tiktok, and X. In the meantime, you can often find me practicing math, reading classics and autobiographies, and learning chess and poker.
           </p>
           <p className="text-sm mb-4">
             <span className="font-bold">Current Interests:</span> Math, Chess, Poker, Machine Learning, (auto)biographies of really interesting people
+          </p>
+          <p className="text-sm mb-4">
+            Feel free to dm and say hey
           </p>
           <section className="mb-8">
             <h2 className="text-lg font-bold mb-4">Experience</h2>
