@@ -1,21 +1,23 @@
+import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 export default function Home() {
   return (
     <div className="relative min-h-screen w-full">
       <div className="absolute inset-0 z-10 flex justify-center font-sans overflow-y-auto">
-        <div className="text-grey text-left max-w-2xl p-8 mb-12">
+        <div className="text-grey text-left w-full max-w-2xl px-5 py-8 sm:px-8 mb-12">
           <h1 className="text-2xl font-bold text-black">
             {" "}
             Ciara Cade
           </h1>
-          <div className="flex items-center space-x-2 text-sm mb-4">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm mb-4">
             <a
               href="mailto:cadeci@umich.edu"
-              className="text-black hover:text-gray-300 transition-colors"
+              className="max-[420px]:w-full text-black hover:text-gray-300 transition-colors"
             >
               cadeci@umich.edu
             </a>
-            <span className="text-gray-500">x</span>
+            <span className="max-[420px]:hidden text-gray-500">x</span>
             <a
               href="https://www.linkedin.com/in/ciaracade"
               className="text-black hover:text-gray-300 transition-colors"
@@ -66,6 +68,36 @@ export default function Home() {
           <p className="text-sm mb-4">
             Feel free to dm and say hey
           </p>
+          <section id="projects" aria-labelledby="projects-heading" className="mb-8">
+            <h2 id="projects-heading" className="text-lg font-bold mb-4">Projects</h2>
+            <a
+              href="https://ciaracade.com/shapeseed"
+              aria-labelledby="shapeseed"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center gap-4 rounded-md focus-visible:outline-offset-4"
+            >
+              <div>
+                <h3 id="shapeseed" className="flex items-center gap-1 text-base font-bold">
+                  <span className="underline-offset-4 group-hover:underline group-focus-visible:underline">
+                    ShapeSeed
+                  </span>
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </h3>
+                <p className="text-sm">
+                  Draw a shape or upload an image to search 2.65 million Minecraft
+                  islands. Get the world seed and coordinates for the closest match.
+                </p>
+              </div>
+              <Image
+                src="/shapeseed-card.png"
+                alt="A heart-shaped Minecraft island"
+                width={80}
+                height={80}
+                className="size-16 shrink-0 rounded-md object-cover object-right sm:size-20"
+              />
+            </a>
+          </section>
           <section className="mb-8">
             <h2 className="text-lg font-bold mb-4">Experience</h2>
             <div className="space-y-4">
