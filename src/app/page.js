@@ -1,6 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 
+const shapeSeedUrl = "https://ciaracade.com/shapeseed";
+
 export default function Home() {
   return (
     <div className="relative min-h-screen w-full">
@@ -70,45 +72,51 @@ export default function Home() {
           </p>
           <section id="projects" aria-labelledby="projects-heading" className="mb-8">
             <h2 id="projects-heading" className="text-lg font-bold mb-4">Projects</h2>
-            <a
-              href="https://ciaracade.com/shapeseed"
-              aria-labelledby="shapeseed"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group flex items-center gap-4 rounded-md focus-visible:outline-offset-4"
-            >
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">
               <div>
-                <h3 id="shapeseed" className="flex items-center gap-1 text-base font-bold">
-                  <span className="underline-offset-4 group-hover:underline group-focus-visible:underline">
+                <h3 id="shapeseed" className="text-base font-bold">
+                  <a
+                    href={shapeSeedUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 underline-offset-4 hover:underline focus-visible:outline-offset-2"
+                  >
                     ShapeSeed
-                  </span>
-                  <ArrowUpRight size={16} aria-hidden="true" />
+                    <ArrowUpRight size={16} aria-hidden="true" />
+                  </a>
                 </h3>
-                <p className="text-sm">
-                  Draw a shape or upload an image to search 2.65 million Minecraft
-                  islands. Get the world seed and coordinates for the closest match.
+                <p className="text-sm [&_a]:underline [&_a]:decoration-gray-300 [&_a]:underline-offset-2 [&_a:hover]:decoration-current [&_a]:focus-visible:outline-offset-2">
+                  My search for a naturally generated Earth in Minecraft drew{" "}
+                  <a
+                    href="https://x.com/ciaraacade/status/2138146147063705860"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="whitespace-nowrap"
+                  >
+                    1.7M views on X
+                  </a>{" "}
+                  and inspired me to build ShapeSeed.{" "}
+                  <a href={shapeSeedUrl} target="_blank" rel="noopener noreferrer">
+                    Draw a shape or upload an image to search 2.65 million Minecraft
+                    islands. Get the world seed and coordinates for the closest match.
+                  </a>
                 </p>
               </div>
-              <Image
-                src="/projects/shapeseed.png"
-                alt="A heart-shaped Minecraft island"
-                width={80}
-                height={80}
-                className="size-16 shrink-0 rounded-md object-cover object-right sm:size-20"
-              />
-            </a>
-            <p className="mt-2 text-sm">
-              My search for a naturally generated Earth in Minecraft drew{" "}
               <a
-                href="https://x.com/ciaraacade/status/2138146147063705860"
+                href={shapeSeedUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="whitespace-nowrap underline decoration-gray-400 underline-offset-2 hover:decoration-current focus-visible:outline-offset-2"
+                className="shrink-0 rounded-md focus-visible:outline-offset-4 sm:w-60"
               >
-                1.7M views on X
-              </a>{" "}
-              and inspired me to build ShapeSeed.
-            </p>
+                <Image
+                  src="/projects/shapeseed.png"
+                  alt="ShapeSeed matches a heart sketch to a heart-shaped Minecraft island."
+                  width={1200}
+                  height={630}
+                  className="h-auto w-full rounded-md"
+                />
+              </a>
+            </div>
           </section>
           <section className="mb-8">
             <h2 className="text-lg font-bold mb-4">Experience</h2>
