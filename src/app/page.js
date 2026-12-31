@@ -90,7 +90,7 @@ export default function Home() {
                 </p>
               </div>
               <Image
-                src="/shapeseed-card.png"
+                src="/projects/shapeseed.png"
                 alt="A heart-shaped Minecraft island"
                 width={80}
                 height={80}
