@@ -97,6 +97,18 @@ export default function Home() {
                 className="size-16 shrink-0 rounded-md object-cover object-right sm:size-20"
               />
             </a>
+            <p className="mt-2 text-sm">
+              My search for a naturally generated Earth in Minecraft drew{" "}
+              <a
+                href="https://x.com/ciaraacade/status/2138146147063705860"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="whitespace-nowrap underline decoration-gray-400 underline-offset-2 hover:decoration-current focus-visible:outline-offset-2"
+              >
+                1.7M views on X
+              </a>{" "}
+              and inspired me to build ShapeSeed.
+            </p>
           </section>
           <section className="mb-8">
             <h2 className="text-lg font-bold mb-4">Experience</h2>
